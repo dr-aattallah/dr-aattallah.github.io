@@ -2719,6 +2719,37 @@ html,body{overflow-x:clip}
   .visitor-counter .visitor-count::after {animation:none}
 }
 </style>
+<style id="unified-hero-clear-glass">
+/* Consistent clear glass for all hero metric cards and action buttons. */
+#home .hero-metrics .metric,
+#home .hero-content > .buttons .btn {
+  background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.025) 52%,rgba(255,255,255,.07));
+  border:1px solid rgba(255,255,255,.68);
+  border-radius:12px;
+  -webkit-backdrop-filter:blur(22px) saturate(115%);
+  backdrop-filter:blur(22px) saturate(115%);
+  box-shadow:inset 0 2px 2px rgba(255,255,255,.67),inset 1px 0 2px rgba(255,255,255,.44),inset 0 -2px 1px rgba(255,255,255,.87),inset 0 0 12px rgba(255,255,255,.035),5px 9px 7px -4px rgba(11,31,58,.1),0 22px 23px -11px rgba(11,31,58,.09);
+}
+#home .hero-metrics .metric span {color:#23364a}
+#home .hero-content > .buttons .btn {
+  color:#102d49;
+  text-shadow:0 1px 1px rgba(255,255,255,.6);
+}
+#home .hero-content > .buttons .btn:hover,
+#home .hero-content > .buttons .btn:focus-visible {
+  color:#071f35;
+  background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05) 52%,rgba(255,255,255,.11));
+  border-color:rgba(255,255,255,.94);
+  box-shadow:inset 0 2px 2px rgba(255,255,255,.72),inset 0 -2px 1px rgba(255,255,255,.9),5px 11px 9px -4px rgba(11,31,58,.13),0 25px 26px -11px rgba(11,31,58,.11);
+}
+#home .hero-content > .buttons .btn:focus-visible {outline:2px solid #102d49;outline-offset:4px}
+#home .hero-content > .buttons .btn.cv {animation:clear-counter-breathe 6.4s ease-in-out infinite}
+#home .hero-content > .buttons .btn.cv::before,
+#home .hero-content > .buttons .btn.cv::after {display:none}
+@media(prefers-reduced-motion:reduce) {
+  #home .hero-content > .buttons .btn.cv {animation:none}
+}
+</style>
 </head>
 
 <body>
