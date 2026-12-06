@@ -2787,6 +2787,25 @@ footer.footer {background:rgba(223,231,238,.45);border-top:1px solid rgba(255,25
 .footer .visitor-counter {color:#294257}
 @media(max-width:640px) {body{background-attachment:scroll}}
 </style>
+<style id="saudi-future-background-theme">
+/* Saudi culture, landscape and digital ambition: background only. */
+body {background:#d9e6ed;background-attachment:scroll}
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background-image:linear-gradient(to bottom,rgba(233,243,250,.08) 0 55%,rgba(233,243,250,.44) 100%),url("assets/images/saudi-future-background.webp");
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:scroll;
+  opacity:1;
+}
+body::after {display:none}
+@media(max-width:640px) {body::before{background-position:72% center}}
+</style>
 </head>
 
 <body>
