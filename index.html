@@ -2875,6 +2875,17 @@ html[dir="rtl"] .hero .hero-flag{left:-16px;right:auto;transform:none}
 @media(max-width:760px){.hero .hero-flag{top:0;right:-6px;width:90px;height:78px}html[dir="rtl"] .hero .hero-flag{left:-6px;right:auto}}
 
 </style>
+<style id="flag-wind-alignment">
+/* Flag: 20% larger, aligned to the outer edge of the metric cards. */
+.hero .hero-flag{top:58px;right:48px;left:auto;width:136.8px;height:120px;opacity:.56;animation:none;overflow:visible;background:none;box-shadow:none;mask-image:none;-webkit-mask-image:none}
+html[dir="rtl"] .hero .hero-flag{left:8px;right:auto;transform:none}
+.hero .hero-flag::before,.hero .hero-flag::after{display:none;animation:none}
+.hero .hero-flag img{object-fit:contain;opacity:.95;transform-origin:15% 50%;filter:saturate(.78) contrast(1.12);mask-image:radial-gradient(ellipse,#000 35%,#000c 62%,transparent 86%);-webkit-mask-image:radial-gradient(ellipse,#000 35%,#000c 62%,transparent 86%);animation:flag-fabric-wave 4.6s ease-in-out infinite}
+@keyframes flag-fabric-wave{0%,100%{transform:perspective(500px) scale(1.65) rotateY(-7deg) skewY(-1deg)}25%{transform:perspective(500px) scale(1.65,1.61) rotateY(9deg) skewY(2deg)}50%{transform:perspective(500px) scale(1.61,1.67) rotateY(-12deg) skewY(-2deg)}75%{transform:perspective(500px) scale(1.67,1.63) rotateY(6deg) skewY(1deg)}}
+@media(max-width:760px){.hero .hero-flag{top:34px;right:0;width:108px;height:93.6px}html[dir="rtl"] .hero .hero-flag{left:0;right:auto}}
+@media(prefers-reduced-motion:reduce){.hero .hero-flag img{animation:none!important;transform:scale(1.65)}}
+
+</style>
 </head>
 
 <body>
