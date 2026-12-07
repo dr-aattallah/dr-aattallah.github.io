@@ -2842,7 +2842,7 @@ footer.footer{background:rgba(248,244,238,.6);border-color:#7d898940;color:#3546
 .footer .visitor-count{background:rgba(255,250,245,.35);color:#344b43;border-color:rgba(255,255,255,.78);text-shadow:0 0 7px rgba(255,250,245,.7);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
 .back-to-top{background:rgba(255,250,245,.65);color:#344b43;border-color:#7d898940}
 @media(max-width:640px){body::before{background-position:65% center}.hero .hero-content{padding:22px 18px}html[lang="en"] .hero h1{font-size:34px}}
-body{background:radial-gradient(ellipse at 8% 9%,#33404c55,transparent 40%),radial-gradient(ellipse at 88% 14%,#b6a58a36,transparent 36%),radial-gradient(ellipse at 74% 63%,#40534e24,transparent 44%),radial-gradient(ellipse at 15% 83%,#b7aa9330,transparent 40%),linear-gradient(132deg,#a0aab7 0%,#b8b9b1 23%,#aab7c4 47%,#bcbeb8 72%,#a1afb9 100%);background-attachment:fixed}
+body{background:linear-gradient(#ffffff33,#ffffff33),radial-gradient(ellipse at 8% 9%,#33404c55,transparent 40%),radial-gradient(ellipse at 88% 14%,#b6a58a36,transparent 36%),radial-gradient(ellipse at 74% 63%,#40534e24,transparent 44%),radial-gradient(ellipse at 15% 83%,#b7aa9330,transparent 40%),linear-gradient(132deg,#a0aab7 0%,#b8b9b1 23%,#aab7c4 47%,#bcbeb8 72%,#a1afb9 100%);background-attachment:fixed}
 body::before{opacity:.6;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff7dbeb 98%,transparent),radial-gradient(2px 2px at 78% 11%,#ffecbecc 98%,transparent),radial-gradient(1px 1px at 38% 62%,#ffffffd9 98%,transparent),radial-gradient(1.5px 1.5px at 91% 74%,#fff6dbd9 98%,transparent),radial-gradient(1px 1px at 65% 43%,#ffffffd9 98%,transparent);background-size:337px 293px,419px 367px,263px 311px,487px 433px,353px 397px;background-repeat:repeat}
 nav{background:#f0f1ef85;border-color:#ffffff80}
 .hero .hero-content{background:transparent;border:0;border-radius:0;padding:16px 0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
@@ -2864,6 +2864,15 @@ html[dir="rtl"] .hero .hero-flag{right:auto;left:0;transform:none}
 #home .hero-content > .buttons .btn.cv:hover,.contact-actions .btn.cv:hover{background:#283d35;color:#fff}
 footer.footer{background:#f0f1ef30}
 @media(max-width:640px){.hero .hero-content{padding:16px 0}html[lang="en"] .hero h1{font-size:39px}.hero .hero-flag{top:22%;width:150px;opacity:.25}body::before{background-position:center}}
+
+</style>
+<style id="flag-placement-refinement">
+/* Approved placement reference: small flag at the outer upper edge. */
+.hero .positioning{background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.hero .hero-flag{top:30px;right:-16px;left:auto;width:114px;height:100px;aspect-ratio:auto;transform:none;animation:none;z-index:0;opacity:.3}
+html[dir="rtl"] .hero .hero-flag{left:-16px;right:auto;transform:none}
+.hero .hero-flag img{object-fit:contain;transform:scale(1.65);animation:none;opacity:.9}
+@media(max-width:760px){.hero .hero-flag{top:0;right:-6px;width:90px;height:78px}html[dir="rtl"] .hero .hero-flag{left:-6px;right:auto}}
 
 </style>
 </head>
