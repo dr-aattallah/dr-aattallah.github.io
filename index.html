@@ -2886,6 +2886,11 @@ html[dir="rtl"] .hero .hero-flag{left:8px;right:auto;transform:none}
 @media(prefers-reduced-motion:reduce){.hero .hero-flag img{animation:none!important;transform:scale(1.65)}}
 
 </style>
+<style id="silk-flag-fit">
+.hero .hero-flag img{mask-image:none;-webkit-mask-image:none;transform:scale(1.03);animation: silk-flag-wave 4.6s ease-in-out infinite}
+@keyframes silk-flag-wave{0%,100%{transform:perspective(500px) scale(1.03) rotateY(-7deg) skewY(-1deg)}25%{transform:perspective(500px) scale(1.03,1.01) rotateY(9deg) skewY(2deg)}50%{transform:perspective(500px) scale(1.01,1.04) rotateY(-12deg) skewY(-2deg)}75%{transform:perspective(500px) scale(1.04,1.02) rotateY(6deg) skewY(1deg)}}
+@media(prefers-reduced-motion:reduce){.hero .hero-flag img{animation:none!important;transform:scale(1.03)}}
+</style>
 </head>
 
 <body>
@@ -2944,7 +2949,7 @@ html[dir="rtl"] .hero .hero-flag{left:8px;right:auto;transform:none}
       </div>
 
       <div class="hero-flag" aria-hidden="true">
-        <img src="assets/images/saudi-flag-glass.png" loading="lazy" decoding="async" alt="" />
+        <img src="assets/images/saudi-flag-silk.png" loading="lazy" decoding="async" alt="" />
       </div>
 
       <div class="hero-metrics" aria-label="Academic profile highlights">
