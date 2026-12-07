@@ -2787,24 +2787,61 @@ footer.footer {background:rgba(223,231,238,.45);border-top:1px solid rgba(255,25
 .footer .visitor-counter {color:#294257}
 @media(max-width:640px) {body{background-attachment:scroll}}
 </style>
-<style id="saudi-future-background-theme">
-/* Saudi culture, landscape and digital ambition: background only. */
-body {background:#d9e6ed;background-attachment:scroll}
-body::before {
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-2;
-  pointer-events:none;
-  background-image:linear-gradient(to bottom,rgba(233,243,250,.08) 0 55%,rgba(233,243,250,.44) 100%),url("assets/images/saudi-future-background.webp");
-  background-position:center;
-  background-size:cover;
-  background-repeat:no-repeat;
-  background-attachment:scroll;
-  opacity:1;
-}
-body::after {display:none}
-@media(max-width:640px) {body::before{background-position:72% center}}
+<style id="approved-warm-jeddah-theme">
+/* Approved light-warm Jeddah concept with clearer glass and protected copy. */
+:root{--navy:#413a3a;--navy-2:#65534f;--text:#413a3a;--muted:#65534f;--gold:#b96f68;--gold-dark:#975f55}
+body{background:#f8f4ee;color:#413a3a}
+body::before{background-image:url("assets/images/jeddah-warm-light-background.webp");background-position:center;background-size:cover;background-repeat:no-repeat;opacity:1}
+body::after{display:none}
+nav{background:rgba(248,244,238,.94);border-color:#e4d8d0;box-shadow:none;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.hero{gap:28px}
+.hero .hero-content{background:rgba(255,250,245,.7);border:1px solid rgba(255,255,255,.66);border-radius:12px;padding:28px;color:#413a3a;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:inset 0 1px 1px rgba(255,255,255,.68),0 8px 22px rgba(65,58,58,.06)}
+.hero .hero-content h1,.hero .subtitle{color:#413a3a;text-shadow:none}
+html[lang="en"] .hero h1{font-size:clamp(31px,4.3vw,47px)}
+.hero .hero-content .eyebrow{color:#935a53}
+.hero .positioning{background:rgba(255,250,245,.32);border-radius:8px;padding:10px 12px;color:#5d504e}
+.hero .positioning span::before{background:#b96f68;box-shadow:none}
+.hero .hero-flag{display:none}
+.hero .name-line{background:linear-gradient(90deg,#b96f68,#e9d4d0);box-shadow:none}
+.hero .photo-panel::before{background:radial-gradient(ellipse,rgba(233,212,208,.35),transparent 68%)}
+.hero .photo{filter:drop-shadow(0 0 3px rgba(255,250,245,.85)) drop-shadow(0 0 9px rgba(233,212,208,.44)) drop-shadow(10px 14px 15px rgba(65,58,58,.15))}
+.hero .hero-card{background:rgba(255,250,245,.6);border-color:rgba(255,255,255,.77);color:#413a3a;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:inset 0 1px 1px #fff,0 9px 22px rgba(65,58,58,.08)}
+.hero .hero-card-label{color:#94675f!important}
+.hero .hero-card strong,.hero .hero-card-copy{color:#413a3a;text-shadow:none}
+#home .hero-metrics{background:rgba(255,250,245,.22);border-color:rgba(255,255,255,.68);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:none}
+#home .hero-metrics .metric{border-color:#dfcfc5}
+#home .hero-metrics .metric strong{color:#8c514b;text-shadow:none}
+#home .hero-metrics .metric span{color:#6b5853}
+#home .hero-content > .buttons .btn,.contact-actions .btn{color:#884a44;border-color:#b9897e;background:transparent;box-shadow:none}
+#home .hero-content > .buttons .btn.cv,.contact-actions .btn.cv{background:#9c4d49;border-color:#9c4d49;color:#fffaf5;box-shadow:none}
+#home .hero-content > .buttons .btn:hover,.contact-actions .btn:hover{background:rgba(233,212,208,.3);color:#884a44}
+#home .hero-content > .buttons .btn.cv:hover,.contact-actions .btn.cv:hover{background:#83413e;color:#fffaf5}
+.academic-profile-links{color:#884a44}
+main .card{background:rgba(255,250,245,.28);border-color:rgba(255,255,255,.72);color:#413a3a;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:inset 0 1px 1px rgba(255,255,255,.74),0 7px 18px rgba(65,58,58,.06)}
+main .card :is(h2,h3,h4,strong){color:#413a3a}
+main .card :is(p,.muted,.lead,.mini p,.dual-card p,.research-focus p,.note-box p,.institution,.ar-card-text,.ar-soft p){color:#65534f}
+main .card :is(.eyebrow,.degree-year){color:#975f55;text-shadow:none}
+main .card :is(.education-card,.mini,.dual-card,.research-group,.research-focus,.note-box,.ar-soft,.office-card){border-color:#e1d3cb}
+main .card .date,main .card .tag{background:rgba(248,244,238,.55);color:#65534f;border-color:#e1d3cb}
+#research [aria-label="Google Scholar metrics"] .mini h3{color:#8c514b;text-shadow:none}
+#contact .contact-intro p,#contact .contact-intro .ar-contact-note{color:#65534f}
+#contact .contact-actions .btn.light{color:#884a44}
+#contact .dual-card a{color:#884a44}
+#publications .pub li,#publications .pub li.featured-publication{color:#65534f;border-color:#e1d3cb}
+#publications .pub li.featured-publication{background:rgba(255,250,245,.38);border-top-color:#b96f68}
+#publications .pub li strong,#publications .pub li.featured-publication strong{color:#413a3a}
+#publications .pub li.featured-publication .publication-badge{color:#884a44;background:rgba(233,212,208,.5)}
+#publications .doi,#publications .pub li.featured-publication .doi,#publications .publication-access a{color:#884a44}
+#publications .publication-expand{background:rgba(255,250,245,.4);color:#413a3a;border-color:#e1d3cb}
+#publications .publication-expand-copy strong{color:#413a3a}
+#publications .publication-expand-copy small{color:#65534f}
+#publications .publication-expand-arrow{border-right-color:#413a3a;border-bottom-color:#413a3a}
+#publications .publication-expand:hover,#publications .publication-expand:focus-visible{background:rgba(248,244,238,.75);color:#413a3a}
+footer.footer{background:rgba(248,244,238,.6);border-color:#e1d3cb;color:#65534f}
+.footer .visitor-counter{color:#65534f}
+.footer .visitor-count{background:rgba(255,250,245,.35);color:#884a44;border-color:rgba(255,255,255,.78);text-shadow:0 0 7px rgba(255,250,245,.7);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+.back-to-top{background:rgba(255,250,245,.65);color:#884a44;border-color:#e1d3cb}
+@media(max-width:640px){body::before{background-position:65% center}.hero .hero-content{padding:22px 18px}html[lang="en"] .hero h1{font-size:34px}}
 </style>
 </head>
 
